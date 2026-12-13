@@ -27,6 +27,14 @@ cp -r agent-skills/agent-architect ~/.claude/skills/
 
 ---
 
+## 📚 Featured: [subjects](https://sritejam.github.io/subjects/)
+
+A free revision site of **key points, not a course**, for the technical topics you need to plan and architect with AI: 12 subjects, 280+ notes covering system design, data, APIs, delivery, GCP, Kubernetes, security, observability and AI. Sourced from official docs, no code, with diagrams, quizzes, search and dark mode. It includes notes on [Agent Skills](https://sritejam.github.io/subjects/12-ai/agent-skills/) and [how to choose between a tool, a Skill and MCP](https://sritejam.github.io/subjects/12-ai/choosing-mechanism/), the ideas behind the agent-skills project above.
+
+[**Read it →**](https://sritejam.github.io/subjects/) · [Source](https://github.com/Sritejam/subjects)
+
+---
+
 ## 📊 Selected projects
 
 | Project | Highlights | Stack |
