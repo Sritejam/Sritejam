@@ -37,11 +37,11 @@ A free revision site of **key points, not a course**, for the technical topics y
 
 ## 📊 Earlier projects
 
-| Project | Year | Highlights | Stack |
+| Project | Highlights | Stack | Year |
 |---|---|---|---|
-| [**Treatment prediction from clinical notes**](https://github.com/Sritejam/Predicting_Treatments) | 2024 | Team capstone; I led modelling. Fine-tuned ClinicalBERT to predict treatments across 12 imbalanced classes: **0.95 weighted F1**, up from 0.93 for a tuned TF-IDF + SVM | Python, ClinicalBERT, Hugging Face, scikit-learn, SMOTE |
-| [**Hybrid RAG for university Q&A**](https://github.com/Sritejam/LLM_RAG_UMBC) | 2024 | FAISS vector search + BM25 + BERT re-ranking over custom semantic chunks with metadata tagging for privacy; **BERTScore F1 0.88** against 20 gold FAQ answers | Python, GPT-3.5, FAISS, BM25, BERT |
-| [**Employee attrition with 500 labels**](https://github.com/Sritejam/Employee_Attrition_Prediction) | 2024 | Semi-supervised: PCA + K-Means++ into 498 clusters, one expert label per cluster for 7,500 unlabelled employees; **81.9% test F1** | Python, scikit-learn |
+| [**Treatment prediction from clinical notes**](https://github.com/Sritejam/Predicting_Treatments) | Team capstone; I led modelling. Fine-tuned ClinicalBERT to predict treatments across 12 imbalanced classes: **0.95 weighted F1**, up from 0.93 for a tuned TF-IDF + SVM | Python, ClinicalBERT, Hugging Face, scikit-learn, SMOTE | 2024 |
+| [**Hybrid RAG for university Q&A**](https://github.com/Sritejam/LLM_RAG_UMBC) | FAISS vector search + BM25 + BERT re-ranking over custom semantic chunks with metadata tagging for privacy; **BERTScore F1 0.88** against 20 gold FAQ answers | Python, GPT-3.5, FAISS, BM25, BERT | 2024 |
+| [**Employee attrition with 500 labels**](https://github.com/Sritejam/Employee_Attrition_Prediction) | Semi-supervised: PCA + K-Means++ into 498 clusters, one expert label per cluster for 7,500 unlabelled employees; **81.9% test F1** | Python, scikit-learn | 2024 |
 
 ---
 
